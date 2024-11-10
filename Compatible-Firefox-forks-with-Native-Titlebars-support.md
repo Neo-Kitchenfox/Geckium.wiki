@@ -2,6 +2,7 @@ As of Mozilla Firefox 128 ESR on Windows, Native Windows Titlebars support is no
 
 If you have been directed to this page by a notification banner in Geckium, it means your installation of Firefox has been updated to 128 ESR or newer, meaning it can no longer be patched for Native Windows Titlebars. To continue using Native Windows Titlebars, you can switch to one of the following forks:
 
+
 _**No forks for Windows currently support Native Windows Titlebars.**_
 
 # Mozilla Firefox (Linux)
