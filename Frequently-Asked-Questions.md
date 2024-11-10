@@ -30,19 +30,26 @@ There isn't a way to become a tester, we invite people when it's needed.
 
 Yes, we currently have incomplete locale files for some of these:
 
+* Catalan;
 * English (United Kingdom);
 * English (United States);
 * Spanish (Chile);
 * Spanish (Spain);
-* _French_*;
+* French;
+* Croatian;
+* Italian;
 * Japanese;
 * Korean;
+* Polish;
 * Portuguese (Brazil);
-* _Romanian_*;
+* Romanian;
+* Russian;
 * Thai;
-* Turkish.
-
-*Abandoned.
+* Tagalog;
+* Turkish;
+* Ukrainian;
+* Vietnamese;
+* Chinese (Simplified).
 
 
 # 7 - Does Geckium re-implement the Chromium Download Shelf (commonly known as Downloads Bar)?
