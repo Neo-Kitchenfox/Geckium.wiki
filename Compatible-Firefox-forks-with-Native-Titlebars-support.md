@@ -7,7 +7,7 @@ _**No forks for Windows currently support Native Windows Titlebars.**_
 
 # Mozilla Firefox (Linux)
 
-While it cannot on Windows, Mozilla Firefox still supports Native Titlebars on Linux! Pair it with https://gitgud.io/wackyideas/aerothemeplasma and you can get the full AERO look for Mozilla Firefox that you are most likely trying to achieve.
+While it cannot on Windows, **Mozilla Firefox still supports Native Titlebars _on Linux_!** Pair it with https://gitgud.io/wackyideas/aerothemeplasma and you can get the full AERO look for Mozilla Firefox that you are most likely trying to achieve.
 
 For new users, a good starting point may be [Kubuntu](https://kubuntu.org/), the official sibling of Canonical Ubuntu featuring the KDE Plasma Desktop Environment (also seen on Valve's Steam OS 3.0+), but for the look in this image you can go with any Linux Operating System you would like AS LONG AS it comes with KDE Plasma.
 
