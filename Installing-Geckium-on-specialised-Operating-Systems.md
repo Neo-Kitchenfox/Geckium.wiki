@@ -1,6 +1,6 @@
 Some Operating Systems have a different, more complicated and distro specific, set of instructions required to be followed to install Geckium. Below is a list of known specialised Operating Systems and their own installation instructions:
 
-# Fedora Silverblue / Kinoite (written by @AyeItsHarry)
+# Fedora Silverblue / Kinoite
 
 For users of immutable Linux distros, the recommended installation method of adding files to the `/usr/lib` directory is simply not possible due to the immutable nature of the root filesystem. Fortunately, for users of systemd powered immutable distros, a tool called `systemd-sysext` can be used to layer Geckium over the root filesystem as an extension image.
 
@@ -24,3 +24,5 @@ Finally, overlay the image, and optionally enable it to be automatically overlay
 # systemd-sysext merge
 # systemctl enable systemd-sysext
 ```
+
+_Written by @AyeItsHarry_
