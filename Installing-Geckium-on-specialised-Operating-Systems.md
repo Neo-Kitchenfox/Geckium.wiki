@@ -25,4 +25,4 @@ Finally, overlay the image, and optionally enable it to be automatically overlay
 # systemctl enable systemd-sysext
 ```
 
-_Written by @AyeItsHarry_
+_Written by [@AyeItsHarry](https://github.com/AyeItsHarry)_
