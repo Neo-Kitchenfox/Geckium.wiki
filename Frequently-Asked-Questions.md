@@ -6,6 +6,7 @@
 # 2 - Does Geckium support Chromium Themes?
 
 Yes.
+
 ![image](https://github.com/user-attachments/assets/f3934bce-2cb9-4a3e-a721-73a462a52b4d)
 
 
