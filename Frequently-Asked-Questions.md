@@ -3,8 +3,9 @@
 ## N O .
 
 
-# 2 - Will Geckium support Chromium Themes?
-Yes, and it already does :) [#geckium](https://discord.com/channels/1140065636857421945/1217197845325811784/1235561784706994259)
+# 2 - Does Geckium support Chromium Themes?
+Yes.
+![image](https://github.com/user-attachments/assets/f3934bce-2cb9-4a3e-a721-73a462a52b4d)
 
 
 # 3 - What version of Firefox does Geckium support?
@@ -40,4 +41,4 @@ Yes, we currently have incomplete locale files for some of these:
 
 # 5 - Does Geckium re-implement the Chromium Download Shelf (commonly known as Downloads Bar)?
 
-Yes, it's here: [#geckium](https://discord.com/channels/1140065636857421945/1217197845325811784/1281403685792125061)
+Yes, it's here: https://youtu.be/hBZe_jbpN3k
