@@ -4,6 +4,7 @@
 
 
 # 2 - Does Geckium support Chromium Themes?
+
 Yes.
 ![image](https://github.com/user-attachments/assets/f3934bce-2cb9-4a3e-a721-73a462a52b4d)
 
@@ -42,3 +43,7 @@ Yes, we currently have incomplete locale files for some of these:
 # 5 - Does Geckium re-implement the Chromium Download Shelf (commonly known as Downloads Bar)?
 
 Yes, it's here: https://youtu.be/hBZe_jbpN3k
+
+# 6 - Why is `about:flags` showing only some or no flags?
+
+Only some of the designs have flags available.
