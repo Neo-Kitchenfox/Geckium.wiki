@@ -3,7 +3,7 @@ As of Mozilla Firefox 128 ESR on Windows, Native Windows Titlebars support is no
 If you have been directed to this page by a notification banner in Geckium, it means your installation of Firefox has been updated to 128 ESR or newer, meaning it can no longer be patched for Native Windows Titlebars. To continue using Native Windows Titlebars, you can switch to one of the following forks:
 
 # Marble
-Marble is a Beta fork of the latest Firefox, it adds Native Controls (such as native titlebar (Aero), and some other controls), not to be mistaken with old Windows support.
+Marble is a Beta fork of the latest Firefox for Windows. It adds Native Controls (such as native titlebar (Aero), and some other controls), not to be mistaken with old Windows support.
 
 https://github.com/Erizur/marble/releases
 
