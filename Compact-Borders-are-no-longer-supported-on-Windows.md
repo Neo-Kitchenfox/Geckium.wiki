@@ -1,6 +1,6 @@
 If you've been pointed to this page, it means you're using Mozilla Firefox 135 or newer on Windows, which features a design change that breaks Compact Borders.
 
-As documented on https://github.com/angelbruni/Geckium/issues/419, a change by Mozilla was made in Firefox 135 and newer that makes the native window borders now permanently show on Windows with absolutely no way to hide them on our side, which completely breaks Compact Borders visually due to Geckium expecting to only have its own custom borders instead.
+As documented on https://github.com/angelbruni/Geckium/issues/419, a change by Mozilla was made in Firefox 135 and onwards that makes the native window borders now permanently show on Windows with absolutely no way to hide them on our side, which completely breaks Compact Borders visually due to Geckium expecting to only have its own custom borders instead.
 
 The change can be traced to this Bugzilla bug report: https://bugzilla.mozilla.org/show_bug.cgi?id=1930292
 
