@@ -14,9 +14,10 @@ New versions of Geckium on Mozilla Firefox 135 and newer now detect this change 
 
 ## Switch to Mozilla Firefox ESR
 
+> [!NOTE]
 _Mozilla Firefox 128 ESR will be supported [until September 16](https://whattrainisitnow.com/release/?version=esr#:~:text=Previous%20ESR%20branch%20is%20EOL)._
 
-Mozilla Firefox ESR releases prior to Mozilla Firefox 140 predate this change and therefore do not have this issue whatsoever, remaining compatible with Compact Borders on Windows. You can get Mozilla Firefox ESR from Firefox's website.
+Mozilla Firefox ESR releases prior to Mozilla Firefox 140 predate this change and therefore do not have this issue whatsoever, remaining compatible with Compact Borders on Windows - you can get it from Firefox's website.
 
 ## Use an unofficial Firefox fork
 
