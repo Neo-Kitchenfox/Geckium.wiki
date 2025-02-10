@@ -27,6 +27,6 @@ Another situation is to use an unofficial Firefox fork such as those listed on h
 
 Finally, you can also switch to Linux or macOS as, unlike Windows, these two alternative Operating Systems never had native window borders in Firefox, making Compact Borders fully compatible regardless of the version of Mozilla Firefox used for Geckium.
 
-This difference also plays a crucial role in allowing Firefox on Linux to have custom borders, such as a full AERO look for Mozilla Firefox when paired with https://gitgud.io/wackyideas/aerothemeplasma.
-
 ![image](https://github.com/user-attachments/assets/9c34fa6f-244d-407d-8dfc-f3db24b664b2)
+
+This difference also plays a crucial role in allowing Firefox on Linux to have custom borders, such as a full AERO look for Mozilla Firefox when paired with https://gitgud.io/wackyideas/aerothemeplasma.
