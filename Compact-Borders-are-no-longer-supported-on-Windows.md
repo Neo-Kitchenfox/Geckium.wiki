@@ -10,6 +10,8 @@ The change can be traced to this Bugzilla bug report: https://bugzilla.mozilla.o
 
 New versions of Geckium on Mozilla Firefox 135 and newer now detect this change and adjust Compact Borders to be square and gapless, as seen in Geckium's predecessor Silverfox, to account for the now forced Firefox window borders.
 
+NOTE: Usage of Firefox is governed by its [Terms of Use](https://www.mozilla.org/en-US/about/legal/terms/firefox/), while forks are exempt from this.
+
 ![FIeH87f](https://github.com/user-attachments/assets/ba3e6ec4-a4dd-4feb-831e-e57098e9fb1c)
 
 ## Switch to Mozilla Firefox ESR
