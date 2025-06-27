@@ -8,6 +8,6 @@ To compensate for this change, as the colour palette from the GTK3 stylesheet is
 
 # Native
 
-As of Mozilla Firefox 140 (ESR) on Windows and macOS, native system styling has been entirely replaced with Firefox's built-in control styling and colour palette, meaning the Native theme is no longer possible to implement in Geckium.
+As of Mozilla Firefox 140 (ESR) on Windows and macOS, native system control rendering has been fully replaced with Firefox's built-in control styling and colour palette, meaning the Native theme is no longer possible to implement in Geckium.
 
 To compensate for this change, Native has been replaced by "Firefox" - a custom enhanced Chromium theme using the vanilla Firefox colour palette, Mica support in Windows 11, and transparent titlebar support in macOS when manually enabled in `about:config`.
