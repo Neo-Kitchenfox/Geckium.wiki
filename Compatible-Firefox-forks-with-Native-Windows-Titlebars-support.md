@@ -7,6 +7,11 @@ Marble is a fork of the latest Firefox for Windows, it is currently in Beta. It 
 
 https://github.com/Erizur/marble/releases
 
+# Unnamed Firefox fork for Windows 7
+An unnamed Generic Firefox fork for Windows 7 that adds Native Controls (such as native titlebar (Aero), and some other controls), as well as restoring support for Windows 7 **and** even Windows Vista.
+
+https://github.com/e3kskoy7wqk/Firefox-for-windows-7/releases
+
 # Mozilla Firefox (Linux)
 
 While it cannot on Windows, **Mozilla Firefox still supports Native Titlebars _on Linux_!** Pair it with https://gitgud.io/wackyideas/aerothemeplasma and you can get the full AERO look for Mozilla Firefox that you are most likely trying to achieve.
