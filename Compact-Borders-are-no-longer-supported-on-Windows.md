@@ -17,7 +17,7 @@ NOTE: Usage of Firefox is governed by its [Terms of Use](https://www.mozilla.org
 ## Switch to Mozilla Firefox ESR
 
 > [!NOTE]
-_Mozilla Firefox 128 ESR will be supported [until September 16](https://whattrainisitnow.com/release/?version=esr#:~:text=Previous%20ESR%20branch%20is%20EOL)._
+_Mozilla Firefox 115 ESR will be supported [until March 24](https://whattrainisitnow.com/release/?version=esr#:~:text=Previous%20ESR%20branch%20is%20EOL)._
 
 Mozilla Firefox ESR releases prior to Mozilla Firefox 140 predate this change and therefore do not have this issue whatsoever, remaining compatible with Compact Borders on Windows - you can get it from Firefox's website.
 
